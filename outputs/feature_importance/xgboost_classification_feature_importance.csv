@@ -1,0 +1,11 @@
+Variable,Importance
+ST_slope,0.45586655
+chest_pain_type,0.10267824
+exercise_angina,0.09646448
+fasting_blood_sugar,0.06732554
+sex,0.06315046
+oldpeak,0.049078163
+max_heart_rate,0.03815409
+resting_ecg,0.036803965
+cholesterol,0.03277065
+age,0.030909965
